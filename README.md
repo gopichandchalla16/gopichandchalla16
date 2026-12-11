@@ -2,11 +2,11 @@
 
 # Gopichand Challa
 
-### AI Engineer
+### Applied AI Engineering | Open to Work
 
-LLM applications, multi agent systems and RAG pipelines in Python
+Python · LLM applications · Agentic systems · RAG · FastAPI
 <br/>
-Guntur, India. Open to remote work and relocation.
+Guntur, India · Available for immediate joining · Chennai, Bengaluru or remote
 
 <a href="mailto:gopichandchalla516@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/gopichandchalla"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -23,8 +23,8 @@ Guntur, India. Open to remote work and relocation.
 |---|---|
 | **Role I am looking for** | AI Engineer, GenAI Engineer, LLM Application Developer |
 | **What I do** | Build LLM apps, RAG pipelines and data services in Python |
-| **Experience** | Two AI internships in 2025, ten AI projects with public code |
-| **Education** | B.Tech, Computer Science and Engineering, 2024 |
+| **Experience** | Two AI internships in 2025; public project and hackathon work |
+| **Education** | B.Tech Computer Science and Engineering, 2024 cohort |
 | **Also learning** | Solana development with Rust and Anchor (Turbin3 Q3 2026 cohort, Solana Fall School) |
 | **Reach me** | gopichandchalla516@gmail.com |
 
@@ -32,13 +32,15 @@ Guntur, India. Open to remote work and relocation.
 
 ## About me
 
-I am an AI engineer from Guntur, India. I graduated in 2024 with a B.Tech in Computer Science and Engineering, and in 2025 I completed two AI internships: Data Science with GenAI at Innomatics Research Labs, and AI at Infosys Springboard.
+I am an AI engineer from Guntur, India. I belong to the 2024 B.Tech Computer Science and Engineering cohort. In 2025 I completed two AI internships: Data Science with GenAI at Innomatics Research Labs, and AI at Infosys Springboard.
 
 I like the part of AI work where a model has to fit inside a real service. That means structured outputs, a fallback for when an API call fails, authentication, and a deployment someone else can call. Most of my projects follow that pattern. Data comes in messy, an LLM or a model reads it, and the service returns a decision with a reason attached.
 
 I learn by building and I keep my code public. Alongside the AI work, I am learning Solana development with Rust and Anchor. I was selected for Solana Fall School and I am part of the Turbin3 Q3 2026 Builders cohort. I am also working through 100 Days of Solana in public, at 78 of 100 days so far.
 
-I am looking for an AI engineer role at an early stage company where I can build, ship and learn quickly. I can work remotely or relocate.
+I am seeking junior Applied AI, GenAI, Python backend and LLM application engineering roles with teams that value practical work, technical interviews and learning ability. I am available for immediate joining and open to relocation or remote work from India.
+
+**[Portfolio and recruiter kit](https://gopichand-exe.pages.dev/)** · **[Contact me](mailto:gopichandchalla516@gmail.com)**
 
 ---
 
@@ -70,7 +72,7 @@ I am looking for an AI engineer role at an early stage company where I can build
 ### StockSense AI
 **Multi agent platform for Indian stocks**
 
-A LangGraph workflow that coordinates eight agents: news sentiment, chart patterns, FII and DII flows, IPO analysis, opportunity signals, a morning briefing, market explanations and a portfolio chat. An LLM router calls Gemini and falls back to Hugging Face. Streamlit and Plotly front end. Built with a team for the ET GenAI Hackathon 2026.
+A LangGraph workflow that coordinates specialized workflows for news sentiment, chart patterns, FII and DII flows, IPO analysis, opportunity signals, a morning briefing, market explanations and a portfolio chat. An LLM router calls Gemini and falls back to Hugging Face. Streamlit and Plotly front end. Built with a team for the ET GenAI Hackathon 2026.
 
 `Python` `LangGraph` `Gemini` `Streamlit` `Plotly`
 
@@ -108,7 +110,7 @@ FastAPI service that checks messages for scams and phishing, keeps multi turn se
 ### Real-Time Industry Insight System
 **Market sentiment and forecasting pipeline**
 
-Built in a team of four during my Infosys Springboard internship. Pulls Google News RSS and Yahoo Finance data, scores sentiment with Gemini from -100 to +100, forecasts with Prophet, and produces a rule based BUY, SELL or HOLD signal. Plotly and Streamlit dashboard with Slack alerts.
+Built in a team of four during my Infosys Springboard internship. Pulls Google News RSS and Yahoo Finance data, explores NLP-based sentiment analysis, fallback handling and visualization. See the repository for implementation details.
 
 `Python` `Gemini` `Prophet` `Streamlit`
 
@@ -144,6 +146,10 @@ A Streamlit app that turns MP3, WAV and M4A files into SRT subtitles with OpenAI
 </tr>
 </table>
 
+### Applied ML and reinforcement learning
+
+[**OpenEnv Smart Contract Audit Environment**](https://github.com/gopichandchalla16/smart-contract-audit-env) — reinforcement learning hackathon project using OpenEnv, Qwen, GRPO and QLoRA. The repository documents training reward improving from 0.030 to 0.329 over 200 steps; this is a training metric, not accuracy. [Model artifact](https://huggingface.co/Gopichand0516/smart-contract-audit-qwen-grpo).
+
 ### More AI work
 
 - [CognitoSync](https://github.com/gopichandchalla16/CardanoNovachain-Nexus): knowledge verification agent built with CrewAI, Masumi and Cardano at the Cardano Hackathon Asia 2025.
@@ -153,22 +159,9 @@ A Streamlit app that turns MP3, WAV and M4A files into SRT subtitles with OpenAI
 
 ---
 
-## How my projects work
+## Engineering focus
 
-The Infosys system, as an example of how I build: take messy input, get a structured result, and keep working when a part fails.
-
-```mermaid
-flowchart LR
-    A[Google News RSS<br/>Yahoo Finance] --> B[Python pipeline]
-    B --> C{Gemini sentiment<br/>-100 to +100}
-    C -->|API fails| D[Lexicon scorer]
-    C --> E[Prophet forecast]
-    D --> E
-    E -->|model fails| F[ARIMA fallback]
-    E --> G[Rule based signal<br/>BUY, SELL or HOLD]
-    F --> G
-    G --> H[Plotly and Streamlit dashboard<br/>Slack alerts]
-```
+I aim to build services with clear inputs and outputs, validation, fallback behavior, reproducible setup and documented limitations. Hackathon prototypes and team projects are identified as such; I welcome practical technical discussions about my contributions.
 
 ---
 
@@ -176,7 +169,7 @@ flowchart LR
 
 | When | Role | What I did |
 |---|---|---|
-| **Oct 2025 to Dec 2025** | **AI Intern, Infosys Springboard** | Worked on a Python market intelligence pipeline with a team of four. Built Gemini sentiment scoring with an automatic fallback, added Prophet forecasting with an ARIMA fallback, and delivered a Plotly and Streamlit dashboard with Slack alerts. |
+| **Oct 2025 to Dec 2025** | **AI Intern, Infosys Springboard** | Worked on a Python market intelligence pipeline with a team of four. Contributed to the team's market intelligence and sentiment analysis project. |
 | **Jan 2025 to Apr 2025** | **Data Science with GenAI Intern, Innomatics Research Labs** | Built LLM apps and chatbots with LangChain, OpenAI APIs and Streamlit. Used prompt engineering, embeddings and RAG, and trained and evaluated models with scikit-learn, Pandas and NumPy. |
 
 ---
