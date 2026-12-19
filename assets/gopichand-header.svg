@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="226" viewBox="0 0 1000 226" role="img" aria-labelledby="title">
+<title id="title">Gopichand Challa | Applied AI and Solana</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#091622"/><stop offset="1" stop-color="#192046"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#63f4ce"/><stop offset="1" stop-color="#b19aff"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9ab6f5" opacity=".28"/></pattern>
+</defs>
+<rect width="1000" height="226" rx="18" fill="url(#bg)"/>
+<rect x="603" width="380" height="226" fill="url(#dots)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="43" y="54" fill="#68efd1" font-family="monospace" font-size="17" letter-spacing="3">GOPICHAND.EXE</text>
+<text x="40" y="126" font-size="55" font-weight="bold" letter-spacing="-2" fill="#f5f8ff">Gopichand Challa</text>
+<text x="43" y="177" fill="#c6d4fa" font-size="26">Applied AI &amp; Solana engineering</text>
+</g>
+<g fill="none" stroke="url(#line)" stroke-width="2.4"><path d="M640 78 C740 -95 840 320 961 83" opacity="0.4"/><path d="M640 83 C740 -80 840 305 961 87" opacity="0.439"/><path d="M640 88 C740 -65 840 290 961 91" opacity="0.47800000000000004"/><path d="M640 93 C740 -50 840 275 961 95" opacity="0.517"/><path d="M640 98 C740 -35 840 260 961 99" opacity="0.556"/><path d="M640 103 C740 -20 840 245 961 103" opacity="0.595"/><path d="M640 108 C740 -5 840 230 961 107" opacity="0.634"/><path d="M640 113 C740 10 840 215 961 111" opacity="0.673"/><path d="M640 118 C740 25 840 200 961 115" opacity="0.712"/><path d="M640 123 C740 40 840 185 961 119" opacity="0.751"/><path d="M640 128 C740 55 840 170 961 123" opacity="0.79"/><path d="M640 133 C740 70 840 155 961 127" opacity="0.829"/><path d="M640 138 C740 85 840 140 961 131" opacity="0.868"/><path d="M640 143 C740 100 840 125 961 135" opacity="0.907"/><path d="M640 148 C740 115 840 110 961 139" opacity="0.9460000000000001"/><path d="M640 153 C740 130 840 95 961 143" opacity="0.985"/></g></svg>
