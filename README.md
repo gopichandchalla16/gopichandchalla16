@@ -1,13 +1,13 @@
 <div align="center">
 
-# Gopichand Challa
+<img src="assets/banner.svg" alt="Gopichand Challa, AI engineer" width="100%"/>
 
-### AI Engineer
+<sub>Guntur, India. Open to remote work, onsite roles and relocation.</sub>
 
-LLM applications, multi agent systems and RAG pipelines in Python
-<br/>
-Guntur, India. Open to remote work and relocation.
+<br/><br/>
 
+<a href="https://gopichand-exe.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=cloudflarepages&logoColor=38BDF8"/></a>
+<a href="https://gopichand-exe.pages.dev/resume/"><img src="https://img.shields.io/badge/Resume-1E293B?style=for-the-badge&logo=readme&logoColor=white"/></a>
 <a href="mailto:gopichandchalla516@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/gopichandchalla"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://dev.to/gopichand_dev"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/></a>
@@ -70,7 +70,7 @@ I am looking for an AI engineer role at an early stage company where I can build
 ### StockSense AI
 **Multi agent platform for Indian stocks**
 
-A LangGraph workflow that coordinates eight agents: news sentiment, chart patterns, FII and DII flows, IPO analysis, opportunity signals, a morning briefing, market explanations and a portfolio chat. An LLM router calls Gemini and falls back to Hugging Face. Streamlit and Plotly front end. Built with a team for the ET GenAI Hackathon 2026.
+A LangGraph pipeline runs four agents in order (chart patterns, signals, news sentiment, explanation) and stops early if price data is unusable. Four more agents (FII and DII flows, IPO analysis, morning briefing, portfolio chat) are called from the Streamlit app. An LLM router calls Gemini, then Hugging Face, then an offline rule engine. Built with a team for the ET GenAI Hackathon 2026, where I led engineering.
 
 `Python` `LangGraph` `Gemini` `Streamlit` `Plotly`
 
@@ -108,7 +108,7 @@ FastAPI service that checks messages for scams and phishing, keeps multi turn se
 ### Real-Time Industry Insight System
 **Market sentiment and forecasting pipeline**
 
-Built in a team of four during my Infosys Springboard internship. Pulls Google News RSS and Yahoo Finance data, scores sentiment with Gemini from -100 to +100, forecasts with Prophet, and produces a rule based BUY, SELL or HOLD signal. Plotly and Streamlit dashboard with Slack alerts.
+Built in a team of four during my Infosys Springboard internship. Pulls Google News RSS and Yahoo Finance data, scores sentiment with Gemini from -100 to +100 and forecasts with Prophet. The ARIMA fallback, lexicon fallback and rule based BUY, SELL or HOLD signal are in the project notebooks. Plotly and Streamlit dashboard with Slack alerts.
 
 `Python` `Gemini` `Prophet` `Streamlit`
 
@@ -139,6 +139,20 @@ A Streamlit app that turns MP3, WAV and M4A files into SRT subtitles with OpenAI
 `Python` `Whisper` `Streamlit`
 
 [Source](https://github.com/gopichandchalla16/Enhancing-Search-Engine-Relevance-for-Video-Subtitles) | [Live demo](https://searchmysubtitles.streamlit.app/)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### response-call-check
+**Offline checks for AI agent function calls**
+
+A small Python command line tool that compares the function calls an agent requested with an expected list, so a prompt change that calls the wrong function or the wrong arguments fails before it is merged. It runs on the standard library, needs no API key or network, and has unit tests and a CI workflow. Written with Codex assistance.
+
+`Python` `OpenAI Responses API` `GitHub Actions`
+
+[Source](https://github.com/gopichandchalla16/response-call-check)
 
 </td>
 </tr>
@@ -176,7 +190,7 @@ flowchart LR
 
 | When | Role | What I did |
 |---|---|---|
-| **Oct 2025 to Dec 2025** | **AI Intern, Infosys Springboard** | Worked on a Python market intelligence pipeline with a team of four. Built Gemini sentiment scoring with an automatic fallback, added Prophet forecasting with an ARIMA fallback, and delivered a Plotly and Streamlit dashboard with Slack alerts. |
+| **Oct 2025 to Dec 2025** | **AI Intern, Infosys Springboard** | Worked on a Python market intelligence pipeline with a team of four. Built Gemini sentiment scoring with an automatic fallback, added Prophet forecasting, and delivered a Plotly and Streamlit dashboard with Slack alerts. |
 | **Jan 2025 to Apr 2025** | **Data Science with GenAI Intern, Innomatics Research Labs** | Built LLM apps and chatbots with LangChain, OpenAI APIs and Streamlit. Used prompt engineering, embeddings and RAG, and trained and evaluated models with scikit-learn, Pandas and NumPy. |
 
 ---
