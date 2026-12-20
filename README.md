@@ -1,4 +1,4 @@
-<img src="assets/gopichand-header.svg" width="100%" alt="Gopichand Challa | Applied AI and Solana engineering">
+<img src="assets/gopichand-header.svg" width="100%" alt="Gopichand Challa | AI agents, evaluations and Python">
 
 <p align="center">
   <a href="https://gopichand-exe.pages.dev/"><strong>Portfolio</strong></a> ·
@@ -8,22 +8,31 @@
   <a href="https://x.com/GopichandAI">X</a>
 </p>
 
-I build Python services, AI agents and Solana tools. I like working out what an app should do when the data it needs is missing.
+I build and test AI agents in Python. One question I keep coming back to is what an agent should do when a tool fails or returns the wrong data.
 
-In a market briefing, an offline summary can still help. In a transaction scanner, a missing record means there's no basis for a safety verdict.
+**Available immediately** for junior AI or Python engineering roles and paid internships. Based in Guntur, India. Open to Chennai, Bengaluru and remote work.
 
-**Open to junior engineering roles and paid internships.** Based in Guntur, India. Available immediately for Chennai, Bengaluru or remote work.
+## Start with the code
 
-## Two fixes you can review
+### [response-call-check](https://github.com/gopichandchalla16/response-call-check) · Maintainer
 
-| Project | What went wrong | Evidence |
-| --- | --- | --- |
-| [AI-Sentinel](https://github.com/gopichandchalla16/AI-Sentinel) | The scanner could label an unknown Solana transaction safe. The patch checks the signature and returns an error when it can't verify the record. | [2/11 → 11/11 passing](https://github.com/gopichandchalla16/AI-Sentinel/pull/1) |
-| [StockSense AI](https://github.com/gopichandchalla16/StockSense-AI) | When both model endpoints returned HTTP 503, the backup called itself. The patch limits the backup to one attempt so the offline brief can run. | [3 fallback tests](https://github.com/gopichandchalla16/StockSense-AI/pull/1) |
+A support agent looks up the wrong order and then tries to cancel it. Would a test catch both mistakes? I built a small command-line tool to check recorded OpenAI Responses API calls without replaying actions or spending API credits.
 
-Both patches were tested with simulated provider responses. The links go to the pull requests in my own repositories.
+[Try the example](https://github.com/gopichandchalla16/response-call-check#try-it-in-a-minute) · [Read the tests](https://github.com/gopichandchalla16/response-call-check/blob/main/test_callcheck.py) · [See the decimal precision fix](https://github.com/gopichandchalla16/response-call-check/commit/d92eb8290ed81e3c29be7982675e55ff1c071018)
 
-## Selected projects
+### [EvalWatch · Precision@K](https://github.com/noora-ekramy/evalwatch/pull/9) · External pull request
+
+I proposed a retrieval scorer for a problem recall alone can miss. If a search returns both relevant documents and three irrelevant ones, recall@5 is 100% but precision@5 is only 40%. [Review the implementation and tests](https://github.com/noora-ekramy/evalwatch/pull/9/files).
+
+## Fixes merged in my repositories
+
+**[StockSense AI](https://github.com/gopichandchalla16/StockSense-AI)** · Team project using LangGraph and Streamlit. When both model providers returned HTTP 503, the backup called itself. [Limiting retries](https://github.com/gopichandchalla16/StockSense-AI/pull/1) lets the offline summary run.
+
+**[AI-Sentinel](https://github.com/gopichandchalla16/AI-Sentinel)** · A missing Solana transaction could be labelled safe. [The fix](https://github.com/gopichandchalla16/AI-Sentinel/pull/1) checks the signature and returns an error if the record can't be verified.
+
+Both fixes were tested with simulated provider responses.
+
+## Other work
 
 ### [OpenEnv · Smart contract audit environment](https://github.com/gopichandchalla16/smart-contract-audit-env)
 
@@ -34,10 +43,6 @@ I built a reinforcement learning environment for reviewing Solidity contracts an
 ### [Project Samarth](https://github.com/gopichandchalla16/Project_Samarth_Prototype)
 
 Python tools query Indian crop and weather datasets. Gemini turns the results into a brief and is asked to cite the dataset behind each claim. [Try the app](https://samarth-data-insights.streamlit.app/)
-
-### [StockSense AI](https://github.com/gopichandchalla16/StockSense-AI)
-
-I used LangGraph to bring price patterns, news sentiment and portfolio questions into a single Streamlit dashboard. [Try the dashboard](https://stocksense-neuralforge.streamlit.app/)
 
 ## Experience and tools
 
