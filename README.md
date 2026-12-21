@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://gopichand-exe.pages.dev/"><strong>Portfolio</strong></a> ·
+  <a href="https://gopichand-exe.pages.dev/resume/">Resume</a> ·
   <a href="https://www.linkedin.com/in/gopichandchalla">LinkedIn</a> ·
   <a href="mailto:gopichandchalla516@gmail.com">Email</a> ·
   <a href="https://dev.to/gopichand_dev">Writing</a> ·
@@ -11,6 +12,24 @@
 I build and test AI agents in Python. One question I keep coming back to is what an agent should do when a tool fails or returns the wrong data.
 
 **Available immediately** for junior AI or Python engineering roles and paid internships. Based in Guntur, India. Open to Chennai, Bengaluru and remote work.
+
+## Proof of work, with links you can check
+
+| Claim | Where to verify it |
+|---|---|
+| I write tests for agent behaviour | [response-call-check](https://github.com/gopichandchalla16/response-call-check): offline checker for recorded function calls, standard library only, 19 passing tests |
+| I fix real failures in my own projects | [StockSense AI fix](https://github.com/gopichandchalla16/StockSense-AI/pull/1) (retries were not bounded when both model providers failed) and [AI-Sentinel fix](https://github.com/gopichandchalla16/AI-Sentinel/pull/1) (a missing transaction was labelled safe). Both merged |
+| I add tests and CI to hackathon code | [NovaAI Nexus](https://github.com/gopichandchalla16/novaai-nexus-honeypot): 22 pytest tests and a GitHub Actions workflow, added after the hackathon |
+| I write down what my projects cannot do | A Known Limitations section in the README of [StockSense AI](https://github.com/gopichandchalla16/StockSense-AI), [AI-Sentinel](https://github.com/gopichandchalla16/AI-Sentinel), [NovaAI Nexus](https://github.com/gopichandchalla16/novaai-nexus-honeypot) and [the audit environment](https://github.com/gopichandchalla16/smart-contract-audit-env) |
+| I work in a team | [Infosys Springboard project](https://github.com/gopichandchalla16/infosys-internship-real-time-industry-insight-system): a team of four, 100 of the 141 commits are mine |
+| I keep shipping | [100 Days of Solana](https://github.com/gopichandchalla16/100-days-of-solana): 78 of 100 days logged in public |
+
+## What I can do on your team
+
+- **Test agents.** Check that an agent called the right tool with the right arguments, before a prompt change ships.
+- **Make LLM features fail safely.** Add retries with a limit, a fallback provider and an offline mode, so an outage does not crash the product.
+- **Build small Python services.** FastAPI endpoints with typed inputs and outputs, API key auth and deployment on Render or Vercel.
+- **Say what is not done.** Every project of mine lists what it does not handle yet.
 
 ## Start with the code
 
@@ -43,6 +62,10 @@ I built a reinforcement learning environment for reviewing Solidity contracts an
 ### [Project Samarth](https://github.com/gopichandchalla16/Project_Samarth_Prototype)
 
 Python tools query Indian crop and weather datasets. Gemini turns the results into a brief and is asked to cite the dataset behind each claim. [Try the app](https://samarth-data-insights.streamlit.app/)
+
+## Where my projects stop
+
+These are hackathon, internship and learning projects. I do not claim users, scale or accuracy numbers I have not measured. For example, NovaAI Nexus detects scams with rules, not a trained model, and the audit environment's training reward says nothing yet about unseen contracts. Each README says so, in the Known Limitations section, so you can judge the work for what it is.
 
 ## Experience and tools
 
